@@ -1,3 +1,4 @@
+// Node 22 ASCII case swap
 import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 
 const name = readdirSync('/input')[0];
